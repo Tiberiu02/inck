@@ -4,6 +4,8 @@ Space efficient, time efficient, web-based note taking app with real time collab
 
 Built in Next.js using WebGL and web sockets.
 
+Try it at https://inck-client.vercel.app/.
+
 # Screenshots
 
 ![alt text](screenshots/3.png)
@@ -11,8 +13,6 @@ Built in Next.js using WebGL and web sockets.
 ![alt text](screenshots/5.png)
 ![alt text](screenshots/2.png)
 ![alt text](screenshots/1.png)
-
-Try it out at [inck.io](https://inck.io)
 
 # Contents
 
